@@ -1,0 +1,16 @@
+# local assets, checkpoints, and runtime outputs
+models/
+third_party/
+logs/
+runs/
+checkpoints/
+artifacts/
+wandb/
+outputs/
+.venv/
+.hf_home/
+.modelscope/
+__pycache__/
+*.pyc
+.env
+*.secret
